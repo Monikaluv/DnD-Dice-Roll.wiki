@@ -1,0 +1,1 @@
+Welcome to the wiki of my little DnD Roll program!
